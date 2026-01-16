@@ -12,6 +12,8 @@
         :image_urls=item.image_urls
       />
     </div>
+
+    <div class="spacer-2"></div>
     
   </div>
   </template>
@@ -112,7 +114,7 @@ const post_details = reactive([
   /* background-color: #d0d3d6; */
   /* font-size: 0.11rem; */
   width: 85%;
-  color: #D8C4B6;
+  color: var(--text-color);
   font-family: Georgia;
 }
 
@@ -121,7 +123,7 @@ const post_details = reactive([
     font-size: 0.2rem;
     margin-bottom: 0.2rem;
     margin-top: 0.2rem;
-    color: #F5EFE7;
+    color: var(--head-color);
 }
 .title0{
   font-weight:500;
@@ -130,6 +132,10 @@ const post_details = reactive([
 }
 .news_detail{
   margin-bottom: 0.1rem;
+}
+.spacer-2 {
+  height: 0.3rem; /* 2 行 */
+  display: none;
 }
 
 @media (max-width: 850px) {
@@ -145,6 +151,10 @@ const post_details = reactive([
   margin-top: 0.1rem;
   margin-left: 5%;
   margin-bottom: 0.15rem;
+}
+.spacer-2 {
+  height: 0.3rem; /* 2 行 */
+  display:block;
 }
 }
 </style>

@@ -32,7 +32,7 @@
 <style scoped>
 #profile{
     width: 70%;
-    color: #D8C4B6;
+    color: var(--text-color);
     display: flex;
     flex-direction: column;
     justify-content: space-around;
@@ -44,7 +44,7 @@
     font-weight: 800;
     margin-top: 0.2rem;
     margin-bottom: 0.15rem;
-    color: #F5EFE7;
+    color: var(--head-color);
 }
 #email{
     font-size: 0.095rem;
@@ -65,7 +65,7 @@
 a{
     text-decoration:none;
     /* color: #37474f; */
-    color: #D8C4B6;
+    color: var(--a-color);
     height:0;
 }
 .ref{
@@ -108,7 +108,6 @@ a{
     font-weight: 800;
     margin-top: 0rem;
     margin-bottom: 0.05rem;
-    color: #F5EFE7;
 }
 #my_avatar{
     width:0.75rem;
@@ -137,7 +136,6 @@ a{
 }
 #profile{
     width: 70%;
-    color: #D8C4B6;
     display: flex;
     flex-direction: column;
     justify-content: space-around;

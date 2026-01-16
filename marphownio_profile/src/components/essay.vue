@@ -78,7 +78,7 @@ const onClickOutside = () => {
 .modal-content{
     padding: 0.5%;
     border: 0.01rem solid #F5EFE7;
-    background-color: #25314785;;
+    background-color: var(--code-color)
 }
 .bibtitle{
     font-weight: 800;
@@ -142,15 +142,15 @@ a{
     background-color: transparent;
     font-size: 80%;     /* 字体大小 */
     /* font-weight: 600; */
-    color: #D8C4B6;;
-    border: 0.01rem solid #F5EFE7;;  /* 设置四周边框，边框宽度为2px，颜色为蓝色 */
+    color: var(--a-color);;
+    border: 0.01rem solid var(--a-color);;  /* 设置四周边框，边框宽度为2px，颜色为蓝色 */
     cursor: pointer;     /* 鼠标指针变为点击样式 */
     border-radius: 0.02rem;   /* 圆角，5px为圆角半径 */
 }
 
 
 .tuchu{
-    color: #F5EFE7;
+    color: var(--a-color);
 }
 .no-style-button {
   all: unset; /* 重置所有样式 */

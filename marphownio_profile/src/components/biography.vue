@@ -2,12 +2,16 @@
 import list_item from './list_item.vue'
 import mini_list_item from './mini_list_item.vue'
 import essay from './essay.vue'
+import { useThemeStore } from '@/views/theme'
+
+
+const themeStore = useThemeStore()
 
 </script>
 <template>
     <div id="Biography">
         <div class="one_col">
-            <div class="title1">Biography</div>
+            <div class="title1 headcolorcontrol">Biography</div>
             <div class="content">
                 I am a full-time master student majoring in Cyberspace Security at <a href="https://security.fudan.edu.cn/">System Software and Security Group</a>, advised by <a href="https://ghong.site/">Prof. Geng Hong</a>. 
             </div>
@@ -84,31 +88,32 @@ import essay from './essay.vue'
             </div>
         </div>
     </div>
+    <div class="spacer-2"></div>
     
 </template>
 
 
 
-<style scoped>
+<style>
 #Biography{
     width: 85%;
-    color: #D8C4B6;
-    font-family: Georgia;
+    font-family: Georgia, "Times New Roman", serif;
     border: none;
+    color: var(--text-color);
 }
 .title1{
     font-weight: 600;
     font-size: 0.2rem;
     margin-bottom: 0.1rem;
     margin-top: 0.2rem;
-    color: #F5EFE7;
+    color: var(--head-color);
 }
 .title2{
     font-weight: 600;
     font-size: 0.15rem;
     margin-bottom: 0.1rem;
     margin-top: 0.1rem;
-    color: #F5EFE7;
+    color: var(--head-color);
 }
 .content{
     width: 90%;
@@ -130,7 +135,7 @@ import essay from './essay.vue'
     opacity:0.8;
 }
 .list_item{
-    font-family: Georgia;
+    font-family: Georgia, "Times New Roman", serif;
     font-size: 0.11rem;
     line-height: 0.15rem;
 }
@@ -140,10 +145,18 @@ import essay from './essay.vue'
 
 a{
     text-decoration:none;
-    color: #D8C4B6;
+    color: var(--a-color);
+}
+.spacer-2 {
+  height: 0.3rem; /* 2 行 */
+  display: none;
 }
 
 @media (max-width: 850px) {
+.spacer-2 {
+  height: 0.3rem; /* 2 行 */
+  display:block;
+}
 .two_col{
     display: flex;
     flex-direction: column;
@@ -155,14 +168,12 @@ a{
     font-size: 0.17rem;
     margin-bottom: 0.1rem;
     margin-top: 0.1rem;
-    color: #F5EFE7;
 }
 .title2{
     font-weight: 600;
     font-size: 0.13rem;
     margin-bottom: 0.08rem;
     margin-top: 0.08rem;
-    color: #F5EFE7;
 }
 .content{
     width: 100%;

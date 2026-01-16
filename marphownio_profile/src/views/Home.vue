@@ -6,7 +6,8 @@ import my_biography from '../components/biography.vue'
 
 <template>
   <div id="most_out">
-    <!-- <my_header></my_header> -->
+
+    <my_header></my_header>
     <div class="flex_box">
       <div class="left">
         <my_profile></my_profile>
@@ -35,7 +36,9 @@ import my_biography from '../components/biography.vue'
   padding: 0;
   overflow-x:auto;
   overflow-y:auto;
-  background-color: #213555;
+  /* 背景颜色*/
+  background-color: var(--bg-color);
+  transition: background-color 0.3s, color 0.3s;
   /* min-width: 120px!important; */
 }
 .flex_box{

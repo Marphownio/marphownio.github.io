@@ -2,16 +2,20 @@
 import my_header from '../components/header.vue'
 import my_profile from '../components/profile.vue'
 import news_list from '../components/news_list.vue'
+import { useThemeStore } from '@/views/theme'
+
+
+const themeStore = useThemeStore()
 </script>
 
 <template>
   <div id="most_out">
-    <!-- <my_header></my_header> -->
+    <my_header></my_header>
     <div class="flex_box">
       <div class="left">
         <my_profile></my_profile>
       </div>
-      <div class="right">
+      <div class="right card">
         <news_list></news_list>
       </div>
       
@@ -19,10 +23,6 @@ import news_list from '../components/news_list.vue'
   </div>
   
 </template>
-
-<script>
-
-</script>
 
 <style scoped>
 #most_out{
@@ -35,7 +35,9 @@ import news_list from '../components/news_list.vue'
   padding: 0;
   overflow-x:auto;
   overflow-y:auto;
-  background-color: #213555;
+  background-color: var(--bg-color);
+  transition: background-color 0.3s, color 0.3s;
+  
 }
 .flex_box{
   width: 100%;

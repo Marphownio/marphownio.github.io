@@ -87,7 +87,7 @@ const post = defineProps({
     padding: 0.05rem;
     /* border: 0.01rem solid #F5EFE7; */
     border-radius: 0.05rem;
-    background-color: #213555;
+    /* background-color: #213555; */
     box-shadow: 0.01rem 0.01rem 0.08rem rgba(0, 0, 0, 0.6);
   }
   .post-content {
@@ -101,8 +101,8 @@ const post = defineProps({
     margin-right: 12px;
   }
   .post-details {
-    /* flex: 1; */
-    background-color:#555555;
+    /* flex: 1; 
+    background-color:#555555;*/
     
   }
   .post-header {
@@ -112,7 +112,7 @@ const post = defineProps({
   }
   .post-text{
     line-height: 0.15rem;
-    color: #F5EFE7;
+    color: var(--text-color);
     font-size: 0.11rem;
   }
   .images1{
