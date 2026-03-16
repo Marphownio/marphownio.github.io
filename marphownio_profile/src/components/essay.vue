@@ -16,10 +16,13 @@
                 </router-link>
             </button>
             <button class="subitems">
-                <a :href="props.code_url">Code</a>
+                <a :href="props.code_url" target="_blank">Code</a>
             </button>
             <button class="subitems" @click="showModal = !showModal">
                 BibTex
+            </button>
+            <button v-if="doi_url" class="subitems">
+                <a :href="props.doi_url" target="_blank">DOI</a>
             </button>
         </div>
         
@@ -44,6 +47,7 @@ const props = defineProps({
     pdf_url:String,
     code_url:String,
     BibTex:String,
+    doi_url:String,
 })
 const showModal = ref(false);
 

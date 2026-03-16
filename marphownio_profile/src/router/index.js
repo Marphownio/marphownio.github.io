@@ -4,6 +4,8 @@ import { createRouter, createWebHashHistory, createWebHistory } from 'vue-router
 import Home from '../views/Home.vue'
 import News from '../views/News.vue'
 import PdfViewer from '@/views/PdfViewer.vue'
+import Blogs from '../views/Blogs.vue'
+import BlogDetail from '../views/BlogDetail.vue'
 
 const routes = [
   {
@@ -15,6 +17,16 @@ const routes = [
     path: '/news',
     name: 'news',
     component: News
+  },
+  {
+    path: '/blogs',
+    name: 'blogs',
+    component: Blogs
+  },
+  {
+    path: '/blogs/:id',
+    name: 'blog-detail',
+    component: BlogDetail
   },
   {
     path: '/pdf',

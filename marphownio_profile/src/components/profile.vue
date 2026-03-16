@@ -6,8 +6,9 @@
         <div id="name">Wuyuao Mai</div>
         <div class="lab">Master Student<br></div>
         <div id="school"><a href="https://www.fudan.edu.cn/">Fudan University</a></div>
-        <div id="email">maiwuyuao20 [at] fudan.edu.cn</div>
-        <div id="email2">wuyuaom [at] acm.org</div>
+        <div id="email2">maiwuyuao20 [at] fudan.edu.cn</div>
+        <div id="last_updated">Last updated: 2026/04/02</div>
+        <!-- <div id="email2">wuyuaom [at] acm.org</div> -->
         <div id="refs">
             <a href="mailto:maiwuyuao20@fudan.edu.cn"><img class="ref" src="../assets/mail.png"></a>
             <a href="https://scholar.google.com/citations?user=RHLR0xUAAAAJ"><img class="ref" src="../assets/google.png"></a>
@@ -57,6 +58,11 @@
     /* font-weight: 800; */
     opacity: 0.75;
     margin-bottom: 0.1rem;
+}
+#last_updated{
+    font-size: 0.085rem;
+    opacity: 0.5;
+    margin-bottom: 0.08rem;
 }
 #school{
     font-size: 0.12rem;
@@ -119,7 +125,13 @@ a{
     font-size: 0.095rem;
     /* font-weight: 800; */
     opacity: 0.75;
-    margin-bottom: -0.02rem;
+    margin-bottom: 0.01rem;
+}
+#last_updated{
+    font-size: 0.08rem;
+    opacity: 0.5;
+    margin-bottom: 0rem;
+    margin-top: 0.05rem;
 }
 .ref{
     width: 100%;

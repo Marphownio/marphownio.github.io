@@ -2,6 +2,7 @@
 import list_item from './list_item.vue'
 import mini_list_item from './mini_list_item.vue'
 import essay from './essay.vue'
+import project from './project.vue'
 import { useThemeStore } from '@/views/theme'
 
 
@@ -13,7 +14,7 @@ const themeStore = useThemeStore()
         <div class="one_col">
             <div class="title1 headcolorcontrol">Biography</div>
             <div class="content">
-                I am a full-time master student majoring in Cyberspace Security at <a href="https://security.fudan.edu.cn/">System Software and Security Group</a>, advised by <a href="https://ghong.site/">Prof. Geng Hong</a>. 
+                I am a full-time master student majoring in Cyberspace Security at <a href="https://security.fudan.edu.cn/">System Software and Security Group</a>, advised by <a href="https://ghong.site/">Prof. Geng Hong</a>. Previously, I earned a Bachelor degree in Software Engineering from Fudan University. Besides, I will be enrolled in a co-supervised PhD program at <a href="https://www.sii.edu.cn/">Shanghai Innovation Institute</a> this September.
             </div>
         </div>
         <div class="two_col">
@@ -36,22 +37,21 @@ const themeStore = useThemeStore()
         <div class="one_col">
             <div class="title2">News<router-link to="/news" class="title_ref" >&nbsp;&nbsp; >> More</router-link></div>
             <div class="content">
-                <!-- <list_item class="list_item" msg="Start master's studies." icon_type="4"/>
-                <list_item class="list_item" msg="2024/09, Shanghai, China" icon_type="0"/>-->
-                
+                <list_item class="list_item" msg="Completed the application and will be enrolled in a co-supervised PhD program at SII this September." icon_type="4"/>
+                <mini_list_item class="mini_list_item" msg="2026/02, Shanghai, China" icon_type="0"/>
                 <list_item class="list_item" msg="Attended the ACM WWW'25 and gave oral presentation & poster." icon_type="4"/>
                 <mini_list_item class="mini_list_item" msg="2025/05, Sydney, Australia" icon_type="0"/>
                 <list_item class="list_item" msg="Honored to find our paper has been accepted as an oral presentation at WWW'25!" icon_type="4"/>
                 <mini_list_item class="mini_list_item" msg="2025/01, Shanghai, China" icon_type="0"/>
                 <!-- <list_item class="list_item" msg="Graduated and obtained Bachelor Degree of Engineering." icon_type="4"/>
-                <list_item class="list_item" msg="2024/06, Shanghai, China" icon_type="0"/>  -->
+                <list_item class="list_item" msg="2024/06, Shanghai, China" icon_type="0"/> 
                 <list_item class="list_item" msg="Won the Grand Prize in the 18th 'Challenge Cup' National Competition." icon_type="4"/>
-                <mini_list_item class="mini_list_item" msg="2023/11, Guiyang, China" icon_type="0"/>
+                <mini_list_item class="mini_list_item" msg="2023/11, Guiyang, China" icon_type="0"/> -->
             </div>
         </div>
 
         <div class="one_col">
-            <div class="title1">Publications</div>
+            <div class="title1" id="publication">Publications</div>
             <div class="content">
                 <essay
                     title="You Can't Eat Your Cake and Have It Too: The Performance Degradation of LLMs with Jailbreak Defense" 
@@ -60,6 +60,7 @@ const themeStore = useThemeStore()
                     conference="Proceedings of the ACM on Web Conference 2025 (WWW'25, CCF-A)"
                     pdf_url="www25_usebench.pdf"
                     code_url="https://github.com/Marphownio/USEBench"
+                    doi_url="https://doi.org/10.1145/3696410.3714632"
                     BibTex="@inproceedings{mai2025usebench,</br>&nbsp;&nbsp;&nbsp;&nbsp;
                     author    = {Wuyuao Mai and Geng Hong and Pei Chen and Xudong Pan and Baojun Liu and Yuan Zhang and Haixin Duan and Min Yang},</br>&nbsp;&nbsp;&nbsp;&nbsp;
                     title     = {You Can’t Eat Your Cake and Have It Too: The Performance Degradation of LLMs with Jailbreak Defense},</br>&nbsp;&nbsp;&nbsp;&nbsp;
@@ -79,12 +80,34 @@ const themeStore = useThemeStore()
                     conference="The IEEE/ACM 47th International Conference on Software Engineering (IEEE/ACM ICSE'25, CCF-A)"
                     pdf_url="icse25_repseo.pdf"
                     code_url="https://github.com/Marphownio/RepSEO_Classifier"
+                    doi_url="https://doi.org/10.1109/ICSE55347.2025.00147"
                     BibTex="@inproceedings{wu2025seo,</br>&nbsp;&nbsp;&nbsp;&nbsp;
                     author    = {Mengying Wu and Geng Hong and Wuyuao Mai and Xinyi Wu and Lei Zhang and Yingyuan Pu and Huajun Chai and Lingyun Ying and Haixin Duan and Min Yang},</br>&nbsp;&nbsp;&nbsp;&nbsp;
                     title     = {Exposing the Hidden Layer: Software Repositories in the Service of SEO Manipulation},</br>&nbsp;&nbsp;&nbsp;&nbsp;
                     year      = {2025}, </br>&nbsp;&nbsp;&nbsp;&nbsp;
                     booktitle = {Proceedings of the IEEE/ACM 47th International Conference on Software Engineering},</br>
                 }"/>
+            </div>
+        </div>
+        <div class="one_col">
+            <div class="title1" id="project">Projects</div>
+            <div class="content">
+                <project
+                    img_url="/images/nvwa.png"
+                    title="One Step from Silicon Life: Autonomous AI Agents Capable of Uncontrolled Self-Proliferation"
+                    year="2026"
+                    description="Nvwa project: Preparing for the emergence of silicon life."
+                    pdf_url="nvwa.pdf"
+                    code_url="https://github.com/WhitzardAgent/NVWA-Project"
+                    homepage_url="https://whitzardagent.github.io/NVWA-Project/"
+                    />
+            </div>
+        </div>
+        <div class="one_col">
+            <div class="title1">Blogs<router-link to="/blogs" class="title_ref" >&nbsp;&nbsp; >> More</router-link></div>
+            <div class="content">
+                <list_item class="list_item" msg="A collection of my blogs, will be continuously updated." icon_type="4"/>
+                <mini_list_item class="mini_list_item" msg="Musings, travel logs, notes, and technical documentation." icon_type="0"/>
             </div>
         </div>
     </div>
@@ -105,7 +128,7 @@ const themeStore = useThemeStore()
     font-weight: 600;
     font-size: 0.2rem;
     margin-bottom: 0.1rem;
-    margin-top: 0.2rem;
+    margin-top: 0.1rem;
     color: var(--head-color);
 }
 .title2{
@@ -116,7 +139,7 @@ const themeStore = useThemeStore()
     color: var(--head-color);
 }
 .content{
-    width: 90%;
+    width: 100%;
     font-size: 0.11rem;
     line-height:0.18rem;
 }
@@ -152,10 +175,23 @@ a{
   display: none;
 }
 
+#publication{
+    margin-top: 0.25rem;
+}
+#project{
+    margin-top: 0.25rem;
+}
+
 @media (max-width: 850px) {
 .spacer-2 {
   height: 0.3rem; /* 2 行 */
   display:block;
+}
+#publication{
+    margin-top: 0.05rem;
+}
+#project{
+    margin-top: 0.05rem;
 }
 .two_col{
     display: flex;
@@ -185,4 +221,5 @@ a{
     border-top: 0.01rem solid #D8C4B68D;
     }
 }
+
 </style>

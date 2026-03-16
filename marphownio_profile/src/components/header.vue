@@ -2,7 +2,7 @@
 <template>
   <div class="fixed-widget">
     <slot>  <svg
-      v-if="!themeStore.isNight"
+      v-if="themeStore.isNight"
       xmlns="http://www.w3.org/2000/svg"
       width="24"
       height="24"
