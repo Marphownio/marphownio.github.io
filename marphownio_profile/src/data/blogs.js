@@ -6,7 +6,7 @@ export const blogs = [
     id: 'a_travel_to_sydney_australia',
     title: 'A Travel to Sydney, Australia',
     platform: 'Travelogue',
-    time: '2026/03/10',
+    time: '2026/03/18',
     summary:
       'Yeah this was my first solo trip abroad. I\'m so proud of myself! :)',
     url: 'https://github.com/Marphownio/pentestAgent',

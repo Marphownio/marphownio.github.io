@@ -253,8 +253,8 @@ onUnmounted(() => {
 
 .markdown-body :deep(img.md-article-image) {
   display: block;
-  width: 90%;
-  max-width: 90%;
+  width: 80%;
+  max-width: 80%;
   max-height: 4.8rem;
   object-fit: contain;
   margin: 0.1rem 0;
