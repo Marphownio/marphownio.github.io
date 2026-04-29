@@ -104,6 +104,16 @@ const themeStore = useThemeStore()
             </div>
         </div>
         <div class="one_col">
+            <div class="title1">Services</div>
+            <div class="content">
+                <list_item class="list_item" msg="Reviewer for IEEE Transactions on Dependable and Secure Computing" icon_type="4"/>
+                <mini_list_item class="mini_list_item" msg="IEEE TDSC, CCF-A" icon_type="0"/>
+                <list_item class="list_item" msg="Teaching Assistant for the Undergraduate Course Fundamentals of Deep Learning" icon_type="4"/>
+                <mini_list_item class="mini_list_item" msg="Fall 2025 - Spring 2026" icon_type="0"/>
+                
+            </div>
+        </div>
+        <div class="one_col" id="blog">
             <div class="title1">Blogs<router-link to="/blogs" class="title_ref" >&nbsp;&nbsp; >> More</router-link></div>
             <div class="content">
                 <list_item class="list_item" msg="A collection of my blogs, will be continuously updated." icon_type="4"/>
@@ -130,6 +140,9 @@ const themeStore = useThemeStore()
     margin-bottom: 0.1rem;
     margin-top: 0.1rem;
     color: var(--head-color);
+}
+#blog{
+    margin-top: 0.15rem;
 }
 .title2{
     font-weight: 600;

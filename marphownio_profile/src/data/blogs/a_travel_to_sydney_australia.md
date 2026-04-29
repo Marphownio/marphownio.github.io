@@ -56,7 +56,7 @@ I explored numerous spots within the city, including the University of Sydney, T
 
 ![QVB](/images/blog2-6.jpg)
 
-## Bondi Bench
+## Bondi Beach
 
 At Bondi Beach, I felt the relaxing sea breeze of the Southern Hemisphere. It was a lively yet peaceful scene, with many people surfing, sunbathing, walking their dogs, or simply zoning out by the water. It felt as though all the beauty and tranquility of the world had converged in this one spot.
 

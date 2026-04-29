@@ -60,7 +60,7 @@ const onClickOutside = () => {
     display: flex;
     flex-direction: row;
     align-items: stretch;
-    margin-bottom : 0.3rem;
+    margin-bottom : 0.2rem;
     width: 100%;
 }
 .project_item{
