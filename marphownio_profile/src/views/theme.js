@@ -31,12 +31,14 @@ export const useThemeStore = defineStore('theme', () => {
       root.style.setProperty('--text-color', '#D8C4B6')
       root.style.setProperty('--head-color', '#F5EFE7')
       root.style.setProperty('--a-color', '#D8C4B6')
+      root.style.setProperty('--need-a-color', '#60a5fa')
       root.style.setProperty('--code-color','#25314785')
     } else {
       root.style.setProperty('--bg-color', '#ffffff')
       root.style.setProperty('--text-color', '#333333')
       root.style.setProperty('--head-color', '#333333')
       root.style.setProperty('--a-color', '#333333')
+      root.style.setProperty('--need-a-color', '#2563eb')
       root.style.setProperty('--code-color','#e3e7ee85')
     }
   }

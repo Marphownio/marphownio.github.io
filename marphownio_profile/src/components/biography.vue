@@ -14,16 +14,16 @@ const themeStore = useThemeStore()
         <div class="one_col">
             <div class="title1 headcolorcontrol">Biography</div>
             <div class="content">
-                I am a full-time master student majoring in Cyberspace Security at <a href="https://security.fudan.edu.cn/">System Software and Security Group</a>, advised by <a href="https://ghong.site/">Prof. Geng Hong</a>. Previously, I earned a Bachelor degree in Software Engineering from Fudan University. Besides, I will be enrolled in a co-supervised PhD program at <a href="https://www.sii.edu.cn/">Shanghai Innovation Institute</a> this September.
+                I am a PhD student at the <a class="aneedcolor" href="https://secsys.fudan.edu.cn">System Software and Security Lab</a> of the <a class="aneedcolor" href="https://cs.fudan.edu.cn">School of Computer Science and Artificial Intelligence</a>, <a class="aneedcolor" href="https://www.fudan.edu.cn/">Fudan University</a>, advised by <a class="aneedcolor" href="https://ghong.site/">Prof. Geng Hong</a> and <a class="aneedcolor" href="https://min-yang-fudan.github.io">Prof. Min Yang</a>. Besides, I am co-supervised by <a class="aneedcolor" href="https://ravensanstete.github.io/en/">Prof. Xudong Pan</a> through a joint PhD program at <a class="aneedcolor" href="https://www.sii.edu.cn/">Shanghai Innovation Institute (SII)</a>.
             </div>
         </div>
         <div class="two_col">
             <div class="one_col">
                 <div class="title2">Education</div>
-                <list_item class="list_item" msg="M.E. Cyberspace Security" icon_type="2"/>
-                <mini_list_item class="mini_list_item" msg="2024/09 ~ Present, Fudan University" icon_type="0"/>
-                <list_item class="list_item" msg="B.E. Software Engineering" icon_type="2"/>
-                <mini_list_item class="mini_list_item" msg="2020/09 ~ 2024/06, Fudan University" icon_type="0"/>
+                <list_item class="list_item" msg="Ph.D. Student in Cyberspace Security" icon_type="2"/>
+                <mini_list_item class="mini_list_item" msg="Sep. 2024 - Present, Fudan University" icon_type="0"/>
+                <list_item class="list_item" msg="B.E. in Software Engineering" icon_type="2"/>
+                <mini_list_item class="mini_list_item" msg="Sep. 2020 – Jun. 2024, Fudan University" icon_type="0"/>
                 <!-- <list_item class="list_item" msg="Aeronautics and Astronautics" icon_type="2"/>
                 <list_item class="list_item" msg="2323.09.01 ~ 2321.06.30, Fudan University" icon_type="0"/> -->
             </div>
@@ -38,11 +38,11 @@ const themeStore = useThemeStore()
             <div class="title2">News<router-link to="/news" class="title_ref" >&nbsp;&nbsp; >> More</router-link></div>
             <div class="content">
                 <list_item class="list_item" msg="Completed the application and will be enrolled in a co-supervised PhD program at SII this September." icon_type="4"/>
-                <mini_list_item class="mini_list_item" msg="2026/02, Shanghai, China" icon_type="0"/>
+                <mini_list_item class="mini_list_item" msg="Feb. 2026, Shanghai, China" icon_type="0"/>
                 <list_item class="list_item" msg="Attended the ACM WWW'25 and gave oral presentation & poster." icon_type="4"/>
-                <mini_list_item class="mini_list_item" msg="2025/05, Sydney, Australia" icon_type="0"/>
+                <mini_list_item class="mini_list_item" msg="May 2025, Sydney, Australia" icon_type="0"/>
                 <list_item class="list_item" msg="Honored to find our paper has been accepted as an oral presentation at WWW'25!" icon_type="4"/>
-                <mini_list_item class="mini_list_item" msg="2025/01, Shanghai, China" icon_type="0"/>
+                <mini_list_item class="mini_list_item" msg="Jan. 2025, Shanghai, China" icon_type="0"/>
                 <!-- <list_item class="list_item" msg="Graduated and obtained Bachelor Degree of Engineering." icon_type="4"/>
                 <list_item class="list_item" msg="2024/06, Shanghai, China" icon_type="0"/> 
                 <list_item class="list_item" msg="Won the Grand Prize in the 18th 'Challenge Cup' National Competition." icon_type="4"/>
@@ -93,13 +93,28 @@ const themeStore = useThemeStore()
             <div class="title1" id="project">Projects</div>
             <div class="content">
                 <project
+                    img_url="/images/opencyberrange.png"
+                    title="AGENTCYBERRANGE: Benchmarking Frontier AI Systems in Realistic Cyber Ranges"
+                    authors="Fengyu Liu*, Jiarun Dai*, Yihe Fan, <b class='tuchu'>Wuyuao Mai</b>, Ziao Li, Bofei Chen, Jie Zhang, Zheng Lou, Bocheng Xiang, Qiyi Zhang, Xudong Pan, Geng Hong, Yuan Zhang, Min Yang"
+                    year="2026, Nuwa Project, Technical Report"
+                    description="111"
+                    pdf_url="agent_cyber_range.pdf"
+                    code_url="https://github.com/AgentCyberRange"
+                    hugging_face="https://huggingface.co/AgentCyberRange"
+                    homepage_url="https://agentcyberrange.io/"
+                    />
+            </div>
+
+            <div class="content">
+                <project
                     img_url="/images/nvwa.png"
                     title="One Step from Silicon Life: Autonomous AI Agents Capable of Uncontrolled Self-Proliferation"
-                    year="2026"
-                    description="Nvwa project: Preparing for the emergence of silicon life."
+                    authors="Geng Hong*, Xudong Pan*, Jiarun Dai*, Jiaqi Luo, <b class='tuchu'>Wuyuao Mai</b>, Min Yang"
+                    year="2026, Nuwa Project, Technical Report"
+                    description="Nuwa studies frontier AI risks, agent safety, autonomy risks, deception, scheming, and loss-of-control. Supported by Whitzard, Nuwa develops open evaluation frameworks, benchmarks, technical notes, and governance evidence for safe and controllable AI."
                     pdf_url="nvwa.pdf"
                     code_url="https://github.com/WhitzardAgent/NVWA-Project"
-                    homepage_url="https://whitzardagent.github.io/NVWA-Project/"
+                    homepage_url="https://whitzard.tech/nuwa/"
                     />
             </div>
         </div>
@@ -109,7 +124,7 @@ const themeStore = useThemeStore()
                 <list_item class="list_item" msg="Reviewer for IEEE Transactions on Dependable and Secure Computing" icon_type="4"/>
                 <mini_list_item class="mini_list_item" msg="IEEE TDSC, CCF-A" icon_type="0"/>
                 <list_item class="list_item" msg="Teaching Assistant for the Undergraduate Course Fundamentals of Deep Learning" icon_type="4"/>
-                <mini_list_item class="mini_list_item" msg="Fall 2025 - Spring 2026" icon_type="0"/>
+                <mini_list_item class="mini_list_item" msg="Spring 2025 - Fall 2025" icon_type="0"/>
                 
             </div>
         </div>
@@ -128,6 +143,10 @@ const themeStore = useThemeStore()
 
 
 <style>
+
+.aneedcolor{
+    color: var(--need-a-color);
+}
 #Biography{
     width: 85%;
     font-family: Georgia, "Times New Roman", serif;

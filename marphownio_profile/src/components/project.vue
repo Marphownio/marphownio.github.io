@@ -7,10 +7,10 @@
             <div class="pro_title">
                 {{ props.title }} <p class="year">({{ props.year }})</p>
             </div>
-            <div class="project_description">
-                {{ props.description }}
+            <div class="authors">
+                <p v-html="props.authors"></p>
             </div>
-            <div class="items">
+            <div class="items" id="project_items">
                 <button class="subitems">
                     <router-link class="subitemsa" :to="{ path: '/pdf', query: { name: props.pdf_url } }" target="_blank">
                     PDF
@@ -18,6 +18,9 @@
                 </button>
                 <button class="subitems">
                     <a :href="props.code_url" target="_blank">Code</a>
+                </button>
+                <button v-if="hugging_face"  class="subitems">
+                    <a :href="props.hugging_face" target="_blank">HF</a>
                 </button>
                 <button v-if="homepage_url"  class="subitems">
                     <a :href="props.homepage_url" target="_blank">Site</a>
@@ -31,8 +34,10 @@
 const props = defineProps({
     title:String,
     year:String,
+    authors:String,
     description:String,
     pdf_url:String,
+    hugging_face:String,
     code_url:String,
     img_url:String,
     BibTex:String,
@@ -50,6 +55,10 @@ const onClickOutside = () => {
 }
 </script>
 <style>
+#project_items {
+    margin-top: -0.02rem;
+
+}
 .year {
     display: inline; /* 将 <p> 标签变为行内元素 */
     /* opacity: 0.7; */
@@ -63,6 +72,7 @@ const onClickOutside = () => {
     margin-bottom : 0.2rem;
     width: 100%;
 }
+
 .project_item{
     display: flex;
     flex-direction: column;
@@ -100,11 +110,6 @@ const onClickOutside = () => {
 a{
     text-decoration:none;
     color: inherit; 
-}
-.authors{
-    /* opacity: 0.8; */
-    font-size: 80%;
-    margin-top: -0.07rem;
 }
 .project_description{
     opacity: 0.7;

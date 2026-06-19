@@ -4,10 +4,10 @@
             <img id="my_avatar" src="/images/0.jpeg" />
         </div>
         <div id="name">Wuyuao Mai</div>
-        <div class="lab">Master Student<br></div>
-        <div id="school"><a href="https://www.fudan.edu.cn/">Fudan University</a></div>
+        <div class="lab">PhD Student<br></div>
+        <div id="school"><a href="https://www.fudan.edu.cn/">FDU</a> & <a href="https://www.sii.edu.cn/">SII</a></div>
         <div id="email2">maiwuyuao20 [at] fudan.edu.cn</div>
-        <div id="last_updated">Last updated: 2026/04/30</div>
+        <div id="last_updated">Last updated: 2026/08/30</div>
         <!-- <div id="email2">wuyuaom [at] acm.org</div> -->
         <div id="refs">
             <a href="mailto:maiwuyuao20@fudan.edu.cn"><img class="ref" src="../assets/mail.png"></a>
