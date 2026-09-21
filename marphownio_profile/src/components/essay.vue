@@ -10,19 +10,22 @@
             {{ props.conference }}
         </div>
         <div class="items">
-            <button class="subitems">
+            <button v-if="pdf_url" class="subitems">
                 <router-link class="subitemsa" :to="{ path: '/pdf', query: { name: props.pdf_url } }" target="_blank">
                 PDF
                 </router-link>
             </button>
-            <button class="subitems">
-                <a :href="props.code_url" target="_blank">Code</a>
+            <button v-if="code_url" class="subitems">
+                <a :href="props.code_url" target="_blank" rel="noopener noreferrer">Code</a>
             </button>
-            <button class="subitems" @click="showModal = !showModal">
+            <button v-if="BibTex" class="subitems" @click="showModal = !showModal">
                 BibTex
             </button>
             <button v-if="doi_url" class="subitems">
-                <a :href="props.doi_url" target="_blank">DOI</a>
+                <a :href="props.doi_url" target="_blank" rel="noopener noreferrer">DOI</a>
+            </button>
+            <button v-if="arxiv_url" class="subitems">
+                <a :href="props.arxiv_url" target="_blank" rel="noopener noreferrer">arXiv</a>
             </button>
         </div>
         
@@ -48,6 +51,7 @@ const props = defineProps({
     code_url:String,
     BibTex:String,
     doi_url:String,
+    arxiv_url:String,
 })
 const showModal = ref(false);
 

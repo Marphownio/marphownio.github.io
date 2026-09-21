@@ -25,6 +25,13 @@ import { reactive } from 'vue';
 
 const post_details = reactive([
   {
+    city: 'Shanghai',
+    country: 'China',
+    time: '2026/08/31',
+    content: 'Started my new PhD journey.',
+    image_urls: [],
+  },
+  {
     city: 'Sydney',
     country: 'Australia',
     time: '2025/04/30',

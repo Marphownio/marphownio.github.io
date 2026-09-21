@@ -20,30 +20,33 @@ const themeStore = useThemeStore()
         <div class="two_col">
             <div class="one_col">
                 <div class="title2">Education</div>
-                <list_item class="list_item" msg="Ph.D. Student in Cyberspace Security" icon_type="2"/>
-                <mini_list_item class="mini_list_item" msg="Sep. 2024 - Present, Fudan University" icon_type="0"/>
+                <list_item class="list_item" msg="Ph.D. Student in Cyberspace Security and Artificial Intelligence" icon_type="2"/>
+                <mini_list_item class="mini_list_item" msg="2026 – Present, Shanghai Innovation Institute & Fudan University" icon_type="0"/>
+                <list_item class="list_item" msg="M.E. in Cyberspace Security" icon_type="2"/>
+                <mini_list_item class="mini_list_item" msg="Sep. 2024 – 2026, Fudan University" icon_type="0"/>
+                <mini_list_item class="mini_list_item" msg="*Transferred to the Ph.D. program in 2026" icon_type="0"/>
                 <list_item class="list_item" msg="B.E. in Software Engineering" icon_type="2"/>
                 <mini_list_item class="mini_list_item" msg="Sep. 2020 – Jun. 2024, Fudan University" icon_type="0"/>
-                <!-- <list_item class="list_item" msg="Aeronautics and Astronautics" icon_type="2"/>
-                <list_item class="list_item" msg="2323.09.01 ~ 2321.06.30, Fudan University" icon_type="0"/> -->
             </div>
             <div class="one_col">
-                <div class="title2">Interests</div>
+                <div class="title2">Research Interests</div>
                 <list_item class="list_item" msg="Cybercrime" icon_type="1"/>
-                <list_item class="list_item" msg="Automated Penetration Testing" icon_type="1"/>
-                <list_item class="list_item" msg="AI Agent" icon_type="1"/>
+                <list_item class="list_item" msg="AI for Security" icon_type="1"/>
+                <list_item class="list_item" msg="AI Safety" icon_type="1"/>
             </div>
         </div>
         <div class="one_col">
             <div class="title2">News<router-link to="/news" class="title_ref" >&nbsp;&nbsp; >> More</router-link></div>
             <div class="content">
+                <list_item class="list_item" msg="Started my new PhD journey." icon_type="4"/>
+                <mini_list_item class="mini_list_item" msg="Aug. 31, 2026, Shanghai, China" icon_type="0"/>
                 <list_item class="list_item" msg="Completed the application and will be enrolled in a co-supervised PhD program at SII this September." icon_type="4"/>
                 <mini_list_item class="mini_list_item" msg="Feb. 2026, Shanghai, China" icon_type="0"/>
                 <list_item class="list_item" msg="Attended the ACM WWW'25 and gave oral presentation & poster." icon_type="4"/>
                 <mini_list_item class="mini_list_item" msg="May 2025, Sydney, Australia" icon_type="0"/>
-                <list_item class="list_item" msg="Honored to find our paper has been accepted as an oral presentation at WWW'25!" icon_type="4"/>
+                <!-- <list_item class="list_item" msg="Honored to find our paper has been accepted as an oral presentation at WWW'25!" icon_type="4"/>
                 <mini_list_item class="mini_list_item" msg="Jan. 2025, Shanghai, China" icon_type="0"/>
-                <!-- <list_item class="list_item" msg="Graduated and obtained Bachelor Degree of Engineering." icon_type="4"/>
+                <list_item class="list_item" msg="Graduated and obtained Bachelor Degree of Engineering." icon_type="4"/>
                 <list_item class="list_item" msg="2024/06, Shanghai, China" icon_type="0"/> 
                 <list_item class="list_item" msg="Won the Grand Prize in the 18th 'Challenge Cup' National Competition." icon_type="4"/>
                 <mini_list_item class="mini_list_item" msg="2023/11, Guiyang, China" icon_type="0"/> -->
@@ -53,6 +56,20 @@ const themeStore = useThemeStore()
         <div class="one_col">
             <div class="title1" id="publication">Publications</div>
             <div class="content">
+                <essay
+                    title="AgentCyberRange: Benchmarking Frontier AI Systems in Realistic Cyber Ranges"
+                    year="2026"
+                    authors="Fengyu Liu, Jiarun Dai, Yihe Fan, <b class='tuchu'>Wuyuao Mai</b>, Xudong Pan, Ziao Li, Qiyi Zhang, Zheng Lou, Yuan Zhang, Geng Hong, and Min Yang"
+                    conference="arXiv:2606.14295"
+                    arxiv_url="https://arxiv.org/abs/2606.14295"
+                    />
+                <essay
+                    title="Shell or Nothing: Real-World Benchmarks and Memory-Activated Agents for Automated Penetration Testing"
+                    year="2025"
+                    authors="<b class='tuchu'>Wuyuao Mai*</b>, Geng Hong*, Qi Liu, Jinsong Chen, Jiarun Dai, Xudong Pan, Yuan Zhang, and Min Yang"
+                    conference="arXiv:2509.09207"
+                    arxiv_url="https://arxiv.org/abs/2509.09207"
+                    />
                 <essay
                     title="You Can't Eat Your Cake and Have It Too: The Performance Degradation of LLMs with Jailbreak Defense" 
                     year="2025"
@@ -91,20 +108,6 @@ const themeStore = useThemeStore()
         </div>
         <div class="one_col">
             <div class="title1" id="project">Projects</div>
-            <div class="content">
-                <project
-                    img_url="/images/opencyberrange.png"
-                    title="AGENTCYBERRANGE: Benchmarking Frontier AI Systems in Realistic Cyber Ranges"
-                    authors="Fengyu Liu*, Jiarun Dai*, Yihe Fan, <b class='tuchu'>Wuyuao Mai</b>, Ziao Li, Bofei Chen, Jie Zhang, Zheng Lou, Bocheng Xiang, Qiyi Zhang, Xudong Pan, Geng Hong, Yuan Zhang, Min Yang"
-                    year="2026, Nuwa Project, Technical Report"
-                    description="111"
-                    pdf_url="agent_cyber_range.pdf"
-                    code_url="https://github.com/AgentCyberRange"
-                    hugging_face="https://huggingface.co/AgentCyberRange"
-                    homepage_url="https://agentcyberrange.io/"
-                    />
-            </div>
-
             <div class="content">
                 <project
                     img_url="/images/nvwa.png"
@@ -180,6 +183,13 @@ const themeStore = useThemeStore()
     flex-direction: row;
     justify-content: space-evenly;
     align-items:flex-start;
+    gap: 0.14rem;
+}
+.two_col > .one_col:first-child{
+    flex: 1.45;
+}
+.two_col > .one_col:last-child{
+    flex: 1;
 }
 .one_col{
     width: 100%;
@@ -230,6 +240,7 @@ a{
     flex-direction: column;
     justify-content: center;
     align-items:flex-start;
+    gap: 0;
 }
 .title1{
     font-weight: 600;

@@ -1,10 +1,6 @@
 <template>
     <div class="mini_list_detail">
-        <p class="date">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-
-
-        <div v-if="props.icon_type=='0'" class="date">&nbsp;&nbsp;{{ props.msg }}</div>
-        <div v-else class="text">&nbsp;&nbsp;{{ props.msg }}</div>
+        <div :class="props.icon_type === '0' ? 'mini_date' : 'mini_text'">{{ props.msg }}</div>
     </div>
 </template>
 
@@ -14,7 +10,7 @@ const props = defineProps({
     icon_type:String,
 })
 </script>
-<style>
+<style scoped>
 .mini_list_detail{
     display: flex;
     flex-direction: row;
@@ -22,9 +18,12 @@ const props = defineProps({
     align-items: center;
     width: 100%;
 }
-.date{
+.mini_date{
     opacity: 0.7;
     font-size: 80%;
-    margin-top: -0.04rem;
+    line-height: 0.13rem;
+    margin-top: -0.01rem;
+    margin-bottom: 0.015rem;
+    padding-left: 0.225rem;
 }
 </style>
