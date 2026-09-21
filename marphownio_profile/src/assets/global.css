@@ -1,6 +1,17 @@
+html {
+  /* Equivalent to the previous 1000px-1200px JS width clamp, without resize reflows. */
+  font-size: clamp(125px, 12.5vw, 150px);
+}
+
+html, body, #app {
+  min-height: 100%;
+}
+
 html, body {
-    margin: 0;
-    padding: 0;
-    height: 100%;
-    /* background-color: #213555; */
-  }
+  margin: 0;
+  padding: 0;
+}
+
+body.norem {
+  font-size: 12px;
+}

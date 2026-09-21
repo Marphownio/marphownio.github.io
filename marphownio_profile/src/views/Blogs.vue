@@ -62,7 +62,8 @@ import blog_list from '../components/blog_list.vue'
 @media (max-width: 850px) {
 .flex_box {
   width: 100%;
-  height: 100%;
+  height: auto;
+  min-height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -82,10 +83,15 @@ import blog_list from '../components/blog_list.vue'
   width: 100%;
   display: flex;
   flex-direction: column;
-  overflow-y: auto;
-  overflow-x: auto;
+  overflow: visible;
   padding-top: 1%;
   align-items: center;
+}
+
+#most_out {
+  position: static;
+  min-height: 100%;
+  overflow: visible;
 }
 }
 </style>

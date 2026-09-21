@@ -76,7 +76,8 @@ import my_biography from '../components/biography.vue'
 @media (max-width: 850px) {
 .flex_box{
   width: 100%;
-  height: 100%;
+  height: auto;
+  min-height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -98,8 +99,7 @@ import my_biography from '../components/biography.vue'
   width:100%;
   display: flex;
   flex-direction: column;
-  overflow-y:auto;
-  overflow-x:auto;
+  overflow: visible;
   padding-top: 1%;
   /* background-color: #d0d3d6; */
   /* justify-content: center; */
@@ -108,10 +108,10 @@ import my_biography from '../components/biography.vue'
 }
 
 #most_out {
-    position: static;   /* 改为正常流，不固定 */
-    height: auto;       /* 高度随内容 */
-    overflow: visible;  /* 内容超出自然滚动 */
-  }
+  position: static;
+  min-height: 100%;
+  overflow: visible;
+}
 
 }
 </style>

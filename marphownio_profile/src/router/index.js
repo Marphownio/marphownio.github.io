@@ -38,7 +38,10 @@ const routes = [
 // 创建路由实例并传入路由配置
 const router = createRouter({
   history: createWebHashHistory(import.meta.env.BASE_URL),
-  routes
+  routes,
+  scrollBehavior(to, from, savedPosition) {
+    return savedPosition || { left: 0, top: 0 }
+  }
 })
 
 export default router

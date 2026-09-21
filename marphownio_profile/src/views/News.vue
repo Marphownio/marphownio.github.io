@@ -72,7 +72,8 @@ const themeStore = useThemeStore()
 @media (max-width: 850px) {
 .flex_box{
   width: 100%;
-  height: 100%;
+  height: auto;
+  min-height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -94,13 +95,18 @@ const themeStore = useThemeStore()
   width:100%;
   display: flex;
   flex-direction: column;
-  overflow-y:auto;
-  overflow-x:auto;
+  overflow: visible;
   padding-top: 1%;
   /* background-color: #d0d3d6; */
   /* justify-content: center; */
   align-items: center;
 
+}
+
+#most_out {
+  position: static;
+  min-height: 100%;
+  overflow: visible;
 }
 }
 </style>
