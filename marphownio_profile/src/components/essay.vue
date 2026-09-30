@@ -25,6 +25,9 @@
                         PDF
                     </router-link>
                 </button>
+                <button v-if="arxiv_url" class="subitems">
+                    <a :href="props.arxiv_url" target="_blank" rel="noopener noreferrer">arXiv</a>
+                </button>
                 <button v-if="code_url" class="subitems">
                     <a :href="props.code_url" target="_blank" rel="noopener noreferrer">Code</a>
                 </button>
@@ -34,8 +37,8 @@
                 <button v-if="doi_url" class="subitems">
                     <a :href="props.doi_url" target="_blank" rel="noopener noreferrer">DOI</a>
                 </button>
-                <button v-if="arxiv_url" class="subitems">
-                    <a :href="props.arxiv_url" target="_blank" rel="noopener noreferrer">arXiv</a>
+                <button v-if="site_url" class="subitems">
+                    <a :href="props.site_url" target="_blank" rel="noopener noreferrer">Site</a>
                 </button>
             </div>
         </div>
@@ -80,6 +83,7 @@ const props = defineProps({
     authors: String,
     conference: String,
     pdf_url: String,
+    site_url: String,
     code_url: String,
     BibTex: String,
     doi_url: String,

@@ -52,7 +52,7 @@ onBeforeUnmount(() => observer?.disconnect())
             <div class="one_col">
                 <div class="title2">Research Interests</div>
                 <list_item class="list_item" msg="Cybercrime" icon_type="1"/>
-                <list_item class="list_item" msg="AI for Security" icon_type="1"/>
+                <list_item class="list_item" msg="AI for Cybersecurity" icon_type="1"/>
                 <list_item class="list_item" msg="AI Safety" icon_type="1"/>
             </div>
         </div>
@@ -84,6 +84,8 @@ onBeforeUnmount(() => observer?.disconnect())
                     authors="Fengyu Liu, Jiarun Dai, Yihe Fan, <b class='tuchu'>Wuyuao Mai</b>, Xudong Pan, Ziao Li, Qiyi Zhang, Zheng Lou, Yuan Zhang, Geng Hong, and Min Yang"
                     conference="arXiv:2606.14295"
                     arxiv_url="https://arxiv.org/abs/2606.14295"
+                    site_url="https://agentcyberrange.io/"
+                    code_url="https://github.com/AgentCyberRange"
                     />
                 <essay
                     img_url="/images/papers/shell-or-nothing.png"
@@ -92,6 +94,7 @@ onBeforeUnmount(() => observer?.disconnect())
                     authors="<b class='tuchu'>Wuyuao Mai*</b>, Geng Hong*, Qi Liu, Jinsong Chen, Jiarun Dai, Xudong Pan, Yuan Zhang, and Min Yang"
                     conference="arXiv:2509.09207"
                     arxiv_url="https://arxiv.org/abs/2509.09207"
+                    code_url="https://github.com/Marphownio/TermiAgent/"
                     />
                 <essay
                     img_url="/images/papers/usebench.png"

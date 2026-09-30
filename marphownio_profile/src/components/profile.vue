@@ -7,7 +7,7 @@
         <div class="lab">PhD Student<br></div>
         <div id="school"><a href="https://www.sii.edu.cn/">SII</a> & <a href="https://www.fudan.edu.cn/">FDU</a></div>
         <div id="email2">maiwuyuao20 [at] fudan.edu.cn</div>
-        <div id="last_updated">Last updated: 2026/08/30</div>
+        <div id="last_updated">Last updated: 2026/09/30</div>
         <!-- <div id="email2">wuyuaom [at] acm.org</div> -->
         <div id="refs">
             <a class="ref-link" href="mailto:maiwuyuao20@fudan.edu.cn" aria-label="Email" title="Email">

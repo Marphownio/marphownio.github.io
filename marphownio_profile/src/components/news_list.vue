@@ -28,8 +28,8 @@ const post_details = reactive([
     city: 'Shanghai',
     country: 'China',
     time: '2026/08/31',
-    content: 'Started my new PhD journey.',
-    image_urls: [],
+    content: 'Started my new PhD journey! A new beginning brings new challenges and also new opportunities. Here’s to the journey ahead! 💪',
+    image_urls: ["/images/blog-260831-1.jpg"],
   },
   {
     city: 'Sydney',
