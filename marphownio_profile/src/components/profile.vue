@@ -50,6 +50,7 @@
     justify-content: space-around;
     align-items:center;
     font-family: Georgia;
+    animation: profile-enter 0.65s ease both;
 }
 #name{
     font-size: 0.18rem;
@@ -136,6 +137,22 @@ a{
 	height:1.1rem;
     position: relative;
     border-radius:50%;
+    box-shadow: 0 0.04rem 0.12rem rgba(15, 23, 42, 0.16);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+#my_avatar:hover{
+    transform: translateY(-0.025rem) scale(1.02);
+    box-shadow: 0 0.06rem 0.16rem rgba(15, 23, 42, 0.22);
+}
+@keyframes profile-enter {
+    from {
+        opacity: 0;
+        transform: translateY(0.08rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 @media (max-width: 850px) {
@@ -150,14 +167,14 @@ a{
     font-size: 0.11rem;
 }
 #name{
-    font-size: 0.15rem;
+    font-size: 0.16rem;
     font-weight: 800;
-    margin-top: 0rem;
+    margin-top: 0.035rem;
     margin-bottom: 0.05rem;
 }
 #my_avatar{
-    width:0.75rem;
-	height:0.75rem;
+    width:0.82rem;
+	height:0.82rem;
     position: relative;
     border-radius:50%;
 }
@@ -178,7 +195,7 @@ a{
     margin-bottom: -0.05rem;
 }
 #profile{
-    width: 70%;
+    width: 78%;
     display: flex;
     flex-direction: column;
     justify-content: space-around;
@@ -186,8 +203,14 @@ a{
     font-family: Georgia;
     margin-bottom:0.25rem;
 }
-#name{
-    font-size: 0.15rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+#profile{
+    animation: none;
+}
+#my_avatar{
+    transition: none;
 }
 }
 </style>

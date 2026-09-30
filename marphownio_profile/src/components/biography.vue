@@ -3,14 +3,35 @@ import list_item from './list_item.vue'
 import mini_list_item from './mini_list_item.vue'
 import essay from './essay.vue'
 import project from './project.vue'
-import { useThemeStore } from '@/views/theme'
+import { onBeforeUnmount, onMounted, ref } from 'vue'
 
+const biography = ref(null)
+let observer
 
-const themeStore = useThemeStore()
+onMounted(() => {
+    const sections = biography.value?.querySelectorAll(':scope > .one_col, :scope > .two_col') ?? []
+
+    if (!('IntersectionObserver' in window)) {
+        sections.forEach((section) => section.classList.add('is-visible'))
+        return
+    }
+
+    observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (!entry.isIntersecting) return
+            entry.target.classList.add('is-visible')
+            observer.unobserve(entry.target)
+        })
+    }, { threshold: 0.08, rootMargin: '0px 0px -5% 0px' })
+
+    sections.forEach((section) => observer.observe(section))
+})
+
+onBeforeUnmount(() => observer?.disconnect())
 
 </script>
 <template>
-    <div id="Biography">
+    <div id="Biography" ref="biography">
         <div class="one_col">
             <div class="title1 headcolorcontrol">Biography</div>
             <div class="content">
@@ -57,6 +78,7 @@ const themeStore = useThemeStore()
             <div class="title1" id="publication">Publications</div>
             <div class="content">
                 <essay
+                    img_url="/images/papers/agent-cyber-range.png"
                     title="AgentCyberRange: Benchmarking Frontier AI Systems in Realistic Cyber Ranges"
                     year="2026"
                     authors="Fengyu Liu, Jiarun Dai, Yihe Fan, <b class='tuchu'>Wuyuao Mai</b>, Xudong Pan, Ziao Li, Qiyi Zhang, Zheng Lou, Yuan Zhang, Geng Hong, and Min Yang"
@@ -64,6 +86,7 @@ const themeStore = useThemeStore()
                     arxiv_url="https://arxiv.org/abs/2606.14295"
                     />
                 <essay
+                    img_url="/images/papers/shell-or-nothing.png"
                     title="Shell or Nothing: Real-World Benchmarks and Memory-Activated Agents for Automated Penetration Testing"
                     year="2025"
                     authors="<b class='tuchu'>Wuyuao Mai*</b>, Geng Hong*, Qi Liu, Jinsong Chen, Jiarun Dai, Xudong Pan, Yuan Zhang, and Min Yang"
@@ -71,6 +94,7 @@ const themeStore = useThemeStore()
                     arxiv_url="https://arxiv.org/abs/2509.09207"
                     />
                 <essay
+                    img_url="/images/papers/usebench.png"
                     title="You Can't Eat Your Cake and Have It Too: The Performance Degradation of LLMs with Jailbreak Defense" 
                     year="2025"
                     authors="<b class='tuchu'>Wuyuao Mai*</b>, Geng Hong*, Pei Chen, Xudong Pan, Baojun Liu, Yuan Zhang, Haixin Duan, Min Yang"
@@ -91,6 +115,7 @@ const themeStore = useThemeStore()
                     doi       = {10.1145/3696410.3714632}</br>
                     }"/>
                 <essay
+                    img_url="/images/papers/repseo.png"
                     title="Exposing the Hidden Layer: Software Repositories in the Service of SEO Manipulation" 
                     year="2024"
                     authors="Mengying Wu*, Geng Hong*, <b class='tuchu'>Wuyuao Mai</b>, Xinyi Wu, Lei Zhang, Yingyuan Pu, Huajun Chai, Lingyun Ying, Haixin Duan, and Min Yang"
@@ -155,6 +180,17 @@ const themeStore = useThemeStore()
     font-family: Georgia, "Times New Roman", serif;
     border: none;
     color: var(--text-color);
+}
+#Biography > .one_col,
+#Biography > .two_col {
+    opacity: 0;
+    transform: translateY(0.1rem);
+    transition: opacity 0.55s ease, transform 0.55s ease;
+}
+#Biography > .one_col.is-visible,
+#Biography > .two_col.is-visible {
+    opacity: 1;
+    transform: translateY(0);
 }
 .title1{
     font-weight: 600;
@@ -263,6 +299,15 @@ a{
     width: 90%;
     border-top: 0.01rem solid #D8C4B68D;
     }
+}
+
+@media (prefers-reduced-motion: reduce) {
+#Biography > .one_col,
+#Biography > .two_col {
+    opacity: 1;
+    transform: none;
+    transition: none;
+}
 }
 
 </style>
