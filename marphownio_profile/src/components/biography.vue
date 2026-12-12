@@ -59,6 +59,10 @@ onBeforeUnmount(() => observer?.disconnect())
         <div class="one_col">
             <div class="title2">News<router-link to="/news" class="title_ref" >&nbsp;&nbsp; >> More</router-link></div>
             <div class="content">
+                <list_item class="list_item" icon_type="4">
+                    AgentCyberRange supports the <a class="aneedcolor" href="https://mp.weixin.qq.com/s/T8n-ueUDwNlQVamfQrMt_w">Alibaba Agent Attack and Defense Challenge</a>. Welcome to participate!
+                </list_item>
+                <mini_list_item class="mini_list_item" msg="Dec. 12, 2026, Shanghai, China" icon_type="0"/>
                 <list_item class="list_item" msg="Started my new PhD journey." icon_type="4"/>
                 <mini_list_item class="mini_list_item" msg="Aug. 31, 2026, Shanghai, China" icon_type="0"/>
                 <list_item class="list_item" msg="Completed the application and will be enrolled in a co-supervised PhD program at SII this September." icon_type="4"/>

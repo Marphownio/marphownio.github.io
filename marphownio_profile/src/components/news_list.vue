@@ -27,6 +27,13 @@ const post_details = reactive([
   {
     city: 'Shanghai',
     country: 'China',
+    time: '2026/12/12',
+    content: '<a href="https://agentcyberrange.io/">AgentCyberRange</a> supports the <a href="https://xz.aliyun.com/agent">Alibaba Agent Attack and Defense Challenge</a>. Welcome to participate! Read the <a href="https://mp.weixin.qq.com/s/T8n-ueUDwNlQVamfQrMt_w">announcement on WeChat</a>.',
+    image_urls: ["/images/alibaba-agent-challenge.png"],
+  },
+  {
+    city: 'Shanghai',
+    country: 'China',
     time: '2026/08/31',
     content: 'Started my new PhD journey! A new beginning brings new challenges and also new opportunities. Here’s to the journey ahead! 💪',
     image_urls: ["/images/blog-260831-1.jpg"],

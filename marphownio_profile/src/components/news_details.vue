@@ -7,7 +7,7 @@
           alt="User Avatar"
         /> -->
         <div class="post-header">
-        <span>@{{ post.time }}, {{ post.city }}, {{ post.country }}</span>
+        <span>@{{ [post.time, post.city, post.country].filter(Boolean).join(', ') }}</span>
         </div>
         <p class="post-text" v-html="post.content"></p>
         <div v-if="post.image_urls.length==1">

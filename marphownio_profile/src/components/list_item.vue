@@ -31,7 +31,7 @@
             </template>
         </svg>
 
-        <div :class="props.icon_type === '0' ? 'list_date' : 'list_text'">{{ props.msg }}</div>
+        <div :class="props.icon_type === '0' ? 'list_date' : 'list_text'"><slot>{{ props.msg }}</slot></div>
     </div>
 </template>
 

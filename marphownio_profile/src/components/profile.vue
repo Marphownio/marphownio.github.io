@@ -26,6 +26,15 @@
                 <span>CV</span>
             </router-link>
         </div>
+        <p class="motto">
+            <span
+                v-for="(motto, index) in mottos"
+                :key="motto"
+                class="motto-text"
+                :class="{ 'is-current': index === currentMotto }"
+                :aria-hidden="index !== currentMotto"
+            >{{ motto }}</span>
+        </p>
         <!-- <div id="buttons">
             <span>Academy</span>
             <el-divider direction="vertical" />
@@ -37,8 +46,37 @@
     
 </template>
 
-<script>
+<script setup>
+import { onBeforeUnmount, onMounted, ref } from 'vue'
 
+const mottos = [
+    'Focus, then switch gears.',
+    'Keep updating your priors.',
+    'Let your work serve your life.',
+]
+const currentMotto = ref(0)
+let rotationTimer
+let motionPreference
+
+function updateRotation() {
+    window.clearInterval(rotationTimer)
+    if (motionPreference.matches || mottos.length < 2) return
+
+    rotationTimer = window.setInterval(() => {
+        currentMotto.value = (currentMotto.value + 1) % mottos.length
+    }, 5500)
+}
+
+onMounted(() => {
+    motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)')
+    motionPreference.addEventListener('change', updateRotation)
+    updateRotation()
+})
+
+onBeforeUnmount(() => {
+    window.clearInterval(rotationTimer)
+    motionPreference?.removeEventListener('change', updateRotation)
+})
 </script>
 
 <style scoped>
@@ -58,6 +96,30 @@
     margin-top: 0.2rem;
     margin-bottom: 0.15rem;
     color: var(--head-color);
+}
+.motto {
+    display: grid;
+    max-width: min(100%, 28ch);
+    margin: 0.14rem 0 0;
+    color: var(--text-color);
+    opacity: 0.8;
+    font-size: 0.095rem;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: center;
+}
+.motto-text {
+    grid-area: 1 / 1;
+    align-self: start;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 280ms ease, visibility 0s linear 280ms;
+}
+.motto-text.is-current {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 440ms ease 280ms;
 }
 #email{
     font-size: 0.095rem;
@@ -206,6 +268,10 @@ a{
 }
 
 @media (prefers-reduced-motion: reduce) {
+.motto-text,
+.motto-text.is-current {
+    transition: none;
+}
 #profile{
     animation: none;
 }
